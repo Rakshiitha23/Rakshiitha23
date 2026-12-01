@@ -1,5 +1,5 @@
-# 💫 Hi 👋, I'm Rakshitha
-**📊Aspiring Data Analyst passionate about transforming Data into meaningful insights.**
+# 💫 Hi there, I'm Rakshitha👋
+**📊 Data Analyst | Python | SQL | Power BI**
 
 Email Me 👉 ✉️ **rakshiitha223@gmail.com** 
 
