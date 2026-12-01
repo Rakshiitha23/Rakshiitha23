@@ -18,17 +18,17 @@ I believe every dataset tells a story. My goal is to uncover that story through 
 
 ---
 
-**🎓 Bsc in Computer Science and Electronic.**
+**-🎓 Bsc in Computer Science and Electronic.**
 
-**📊 Interested in Data Analytics and Business Intelligence.**
+**-📊 Interested in Data Analytics and Business Intelligence.**
 
-**💻 Hands-on experience with Python, SQL, Power BI, and Excel.**
+**-💻 Hands-on experience with Python, SQL, Power BI, and Excel.**
 
-**📈 Experienced in data cleaning, exploratory data analysis, data modeling, and dashboard development.**
+**-🌱 Continuously learning and building practical projects.**
 
-**🌱 Continuously learning and building practical projects.**
+**- ✏️I enjoy documenting my projects on Medium to gain a deeper undersating of my work.**
 
-**🎯 Looking for entry-level opportunities in Data Analytics.**
+**-🎯 Looking for entry-level opportunities in Data Analytics.**
 
 
 ## 🌐 Socials:
