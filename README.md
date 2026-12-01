@@ -1,7 +1,35 @@
 # 💫 Hi there, I'm Rakshitha👋
-**📊 Data Analyst | Python | SQL | Power BI**
+**📊 Aspiring Data Analyst | Python | SQL | Power BI | Excel.**
 
-Email Me 👉 ✉️ **rakshiitha223@gmail.com** 
+Welcome to my GitHub Profile! I'm passionate about transforming raw data into meaningful insights and creating data-driven solutions.
+
+I believe every dataset tells a story. My goal is to uncover that story through data analysis, visualization, and problem-solving.
+
+📫 Connect With Me
+
+💼 LinkedIn: www.linkedin.com/in/rakshiitha223
+
+📧 Email: rakshiitha223@gmail.com
+
+
+
+
+💡 About Me
+
+---
+
+**🎓 Bsc in Computer Science and Electronic.**
+
+**📊 Interested in Data Analytics and Business Intelligence.**
+
+**💻 Hands-on experience with Python, SQL, Power BI, and Excel.**
+
+**📈 Experienced in data cleaning, exploratory data analysis, data modeling, and dashboard development.**
+
+**🌱 Continuously learning and building practical projects.**
+
+**🎯 Looking for entry-level opportunities in Data Analytics.**
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/rakshiitha_nagaraj) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/rakshiitha223) 
