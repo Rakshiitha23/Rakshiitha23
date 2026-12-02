@@ -20,7 +20,7 @@ I believe every dataset tells a story. My goal is to uncover that story through 
 
 **-🎓 Bsc in Computer Science and Electronic.**
 
-**-📊 Interested in Data Analytics and Business Intelligence.**
+**-📊 Passionate about discovering insight from data.**
 
 **-💻 Hands-on experience with Python, SQL, Power BI, and Excel.**
 
